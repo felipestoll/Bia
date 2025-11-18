@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "BIA - Bio Intelligence Assistant",
+    "slug": "bia-app-felipe-stoll",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    
+    
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.felipe.biaapp",
+      "infoPlist": {
+        
+        "ITSAppUsesNonExemptEncryption": false 
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "package": "com.felipe.biaapp"
+    },
+
+    
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "build": {
+        "babel": {
+          "include": ["react-native-web"]
+        }
+      },
+      "csp": {
+        
+        "enable": true,
+        "policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval';"
+      }
+    },
+    
+    
+    "extra": {
+      "eas": {
+        
+        "projectId": "7d5fea4c-88e8-4970-85b9-4dfbb680948d" 
+      }
+    }
+  }
+}
